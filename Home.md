@@ -43,6 +43,16 @@ De code is met de correcte manier geschreven, door semantische code is de site o
 * Document has a <title> element
 Het document heeft een titel. Gebruikers kunnen hierdoor al bij hun tab zien bij welke pagina ze zijn in de site, dus is het makkelijker te gebruiken als je werkt met meerdere tabs.
 
+* <frame> or <iframe> elements have a title
+De <iframe> tags hebben titel, dus dat betekent dat screenreader beter de informatie kunnen lezen die in een frame zit. Screenreader gebruiken de titel om te beschrijven wat er zit in een frame.
+
+### Negatieve uitkomsten
+1. Image elements do not have [alt] attributes
+1. Links do not have a discernible name
+1. [user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
+1. Heading elements are not in a sequentially-descending order
 
 
- 
+
+
+
