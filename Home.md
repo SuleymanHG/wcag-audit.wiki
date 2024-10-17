@@ -52,6 +52,19 @@ De <iframe> tags hebben titel, dus dat betekent dat screenreader beter de inform
 1. [user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
 1. Heading elements are not in a sequentially-descending order
 
+* Image elements do not have [alt] attributes
+Dit houd in dat de [alt] attribuut in de img tag geen tekst heeft. De alt tekst is bedoelt voor screenreaders, zodat ze kunnen voorlezen voor bv blinde mensen wat de foto in de site laat zien, daarom is het ook belangrijk dat je een goed beschrijvende alt tekst verzint voor de image die je plaatst op de site.
+
+* Links do not have a discernible name
+Dit houd in dat een link niet duidelijk wordt weergegeven op de site, links moeten op de site en in de code goed geschreven worden. In plaats van  onmouseover(), mouseover(), hover(), onmouseout(), mouseout() kan er bv gebruik gemaakt worden van events zoals onfocus(), focus(), onblur() of blur().
+
+* [user-scalable="no"] is used in the <meta name="viewport"> element or the [maximum-scale] attribute is less than 5.
+Hier wordt bedoelt dat je of [user-scalable=no] hebt gedaan of [maximum-scale] onde de 5 hebt, in beide gevallen moet je het aanpassen. Gebruikers die slecht zien moeten kunnen zoomen in de site, als dit uit staat is het niet accessible voor hun.
+
+* Heading elements are not in a sequentially-descending order
+
+
+
 
 
 
