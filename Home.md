@@ -62,6 +62,9 @@ Dit houd in dat een link niet duidelijk wordt weergegeven op de site, links moet
 Hier wordt bedoelt dat je of [user-scalable=no] hebt gedaan of [maximum-scale] onde de 5 hebt, in beide gevallen moet je het aanpassen. Gebruikers die slecht zien moeten kunnen zoomen in de site, als dit uit staat is het niet accessible voor hun.
 
 * Heading elements are not in a sequentially-descending order
+Hier wordt bedoelt dat je de heading elements op hun volgorde moet gebruiken, dus je moet niet van een h1 naar een h3 springen maar van een h1 naar een h2. Dit is zodat screenreaders de tekst goed kan lezen.
+
+## Handmatig testen
 
 
 
