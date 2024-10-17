@@ -12,5 +12,37 @@ Ik ben begonnen met het bekijken van de score:
 ![Schermafbeelding 2024-10-17 223654](https://github.com/user-attachments/assets/4cc61ef9-407d-4574-b638-6fbdc73404a1)
 
 ### Positieve uitkomsten
+1. [aria-*] attributes match their roles
+1. [aria-hidden="true"] is not present on the document <body>
+1. [role]s have all required [aria-*] attributes
+1. [aria-*] attributes have valid values
+1. [aria-*] attributes are valid and not misspelled
+1. ARIA attributes are used as specified for the element's role
+1. [aria-hidden="true"] elements do not contain focusable descendents
+1. Elements use only permitted ARIA attributes
+1. [role] values are valid
+1. Background and foreground colors have a sufficient contrast ratio
+1. Document has a <title> element
+1. <frame> or <iframe> elements have a title
+1. <html> element has a [lang] attribute
+1. <html> element has a valid value for its [lang] attribute
+1. Lists contain only 'li' elements and script supporting elements (**script** and **template**).
+1. List items **(li)** are contained within **ul**, **ol** or **menu** parent elements
+1. Touch targets have sufficient size and spacing.
+1. Uses ARIA roles only on compatible elements
+1. Deprecated ARIA roles were not used
+1. Image elements do not have [alt] attributes that are redundant text.
+
+**Paar uitkomsten:**
+* <html> element has a [lang] attribute
+Het html document heeft een lang attribute. We hieruit zien dat de browser weet welke taal de site is, dit is goed voor gebruikers die misschien een andere taal spreken, want tegenwoordig kan een browser de site ook voor je vertalen. 
+
+* List items **(li)** are contained within **ul**, **ol** or **menu** parent elements
+De code is met de correcte manier geschreven, door semantische code is de site ook meteen meer accessible voor mensen die het nodig hebben. De semantische code zorgt ervoor dat de browser de functies bv voor een screenreader goed kan gebruiken.
+
+* Document has a <title> element
+Het document heeft een titel. Gebruikers kunnen hierdoor al bij hun tab zien bij welke pagina ze zijn in de site, dus is het makkelijker te gebruiken als je werkt met meerdere tabs.
+
+
 
  
