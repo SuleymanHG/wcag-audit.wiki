@@ -66,9 +66,13 @@ Hier wordt bedoelt dat je de heading elements op hun volgorde moet gebruiken, du
 
 ## Handmatig testen
 
+Ik heb de website getest en heb een paar handmatige testen.
+Ik heb een keyboard test gedaan tijdens het drukken van de tab skipt hij sommige containers. Hier (zie foto) skipt hij de fitness container en gaat hij direct naar de 2e.
 
+![Schermafbeelding 2024-10-18 013414](https://github.com/user-attachments/assets/091d30dc-7f41-4495-b4fe-c542633a8f64)
 
+Ik heb ook een kleurcontrast check gedaan de check gaf aan dat het goed was.
 
-
+![Schermafbeelding 2024-10-25 103552](https://github.com/user-attachments/assets/06546238-82e1-4650-a47f-f06042c1cc80)
 
 
